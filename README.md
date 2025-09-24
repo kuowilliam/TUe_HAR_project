@@ -110,15 +110,3 @@ project_root/
    * Exploratory analysis (boxplots, KDEs, PCA, t-SNE)
    * Supervised model training & evaluation (confusion matrices, metrics)
    * Unsupervised clustering (KMeans, GMM, FCM)
-
----
-
-## Outputs
-
-* **Feature table**: `all_windows_features.csv` (exported features per window).
-* **Visualizations**:
-
-  * Feature distributions (time, frequency, derived features)
-  * PCA & t-SNE embeddings
-  * Confusion matrices for supervised models
-  * PCA scatter plots for unsupervised clustering
